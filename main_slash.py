@@ -96,14 +96,15 @@ async def quiz_slash(interaction: discord.Interaction, num_questions: int = 10):
         question_msg = await interaction.followup.send(embed=embed)
         
         # Thêm reactions cho các lựa chọn
-        for emoji in ['🇦', '🇧', '🇨', '🇩']:
-            await question_msg.add_reaction(emoji)
+        if question_msg:
+            for emoji in ['🇦', '🇧', '🇨', '🇩']:
+                await question_msg.add_reaction(emoji)
         
         # Chờ phản hồi từ người chơi
         def check(reaction, user):
             return (user == interaction.user and 
                    str(reaction.emoji) in ['🇦', '🇧', '🇨', '🇩'] and 
-                   reaction.message.id == question_msg.id)
+                   question_msg and reaction.message.id == question_msg.id)
         
         try:
             reaction, user = await bot.wait_for('reaction_add', timeout=30.0, check=check)
