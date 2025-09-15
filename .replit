@@ -33,6 +33,10 @@ deploymentTarget = "vm"
 run = ["python", "main_slash.py"]
 
 [[ports]]
+localPort = 5277
+externalPort = 3001
+
+[[ports]]
 localPort = 6992
 externalPort = 3000
 
