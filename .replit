@@ -27,3 +27,7 @@ args = "python main_slash.py"
 
 [workflows.workflow.metadata]
 outputType = "console"
+
+[deployment]
+deploymentTarget = "vm"
+run = ["python", "main_slash.py"]
