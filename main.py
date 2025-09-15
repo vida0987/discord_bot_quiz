@@ -26,7 +26,8 @@ except json.JSONDecodeError:
 @bot.event
 async def on_ready():
     print(f'🤖 {bot.user} đã sẵn sàng!')
-    print(f'📋 ID Bot: {bot.user.id}')
+    if bot.user:
+        print(f'📋 ID Bot: {bot.user.id}')
     print(f'📚 Số câu hỏi có sẵn: {len(all_questions)}')
     print('=' * 50)
 
