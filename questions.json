@@ -308,7 +308,7 @@
         "C": "Frye",
         "D": "Soest"
       },
-      "correct_answer": "D"
+      "correct_answer": "C"
     },
     {
       "question": "Danh sách 5 của con đường Quái vật là gì?",
@@ -951,12 +951,12 @@
       "correct_answer": "A"
     },
     {
-      "question": "\"Địa Ngục\" thuộc về Con đường nào?",
+      "question": "\"Vực thẳm\" thuộc về Con đường nào?",
       "options": {
-        "A": "Con đường Quỷ",
+        "A": "Con đường Ác Quỷ",
         "B": "Con đường Tử Vong",
         "C": "Con đường Bóng Tối",
-        "D": "Con đường Kỵ Sĩ"
+        "D": "Con đường Chiến Sĩ"
       },
       "correct_answer": "A"
     },
